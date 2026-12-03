@@ -1,6 +1,7 @@
 # tools-site — the landing page for `kostyk348/tools`
 
-Static, single-file landing page for the [tools](https://github.com/kostyk348/tools) repository:
+Static, single-file landing page for the `tools` repository (private at the moment, so the
+name is not a link here):
 small dependency-free system services for Linux (the tunnel that replays a TLS handshake, the
 network read as files, an exactly-once job queue, hash-free deduplication, scheduler jitter
 measurement).
